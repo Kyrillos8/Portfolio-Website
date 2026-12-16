@@ -1,5 +1,23 @@
 [
   {
+    "name": "Banky",
+    "desc": "Funds-transfer web app with transactional transfers, backend validation and JWT-secured endpoints. Built using Java, Spring Boot, Spring Security, Angular, PostgreSQL.",
+    "image": "banky",
+    "category": "Spring",
+    "links": {
+      "code": "https://github.com/Kyrillos8/Banky"
+    }
+  },
+  {
+    "name": "Auto Parts Inventory",
+    "desc": "Arabic-first, offline-first inventory & sales system with a ledger-based design, 29 reports and CI. Built using Flutter, Dart, SQLite/Drift, GitHub Actions.",
+    "image": "inventory",
+    "category": "Flutter",
+    "links": {
+      "code": "https://github.com/Kyrillos8/automotive-inventory"
+    }
+  },
+  {
     "name": "Expand",
     "desc": "VTO Built using Node.js, Next.js, MongoDB, S3, EC2",
     "image": "VTO",
@@ -47,7 +65,7 @@
   {
     "name": "Java <3 C!",
     "desc": "A simple Java console application that demonstrates the use of JNI (Java Native Interface) to call C functions from Java code built using Java, C, OS.",
-    "image": "Java&C",
+    "image": "java&c",
     "category": "Java",
     "links": {
       "code": "https://github.com/Kyrillos8/Java-C"

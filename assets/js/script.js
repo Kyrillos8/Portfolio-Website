@@ -71,7 +71,7 @@ document.addEventListener('visibilitychange',
 
 // <!-- typed js effect starts -->
 var typed = new Typed(".typing-text", {
-    strings: ["software engineer", "backend development", "web designing", "web development"],
+    strings: ["Finastra FCC & Trade Innovation", "banking software", "Java backend development", "system integration"],
     loop: true,
     typeSpeed: 50,
     backSpeed: 25,
