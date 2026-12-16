@@ -4,7 +4,7 @@
         "icon": "https://img.icons8.com/color/48/000000/bank-building.png"
     },
     {
-        "name": "Trade Innovation (FTI)",
+        "name": "Finastra FTI",
         "icon": "https://img.icons8.com/color/48/000000/globe--v1.png"
     },
     {
@@ -20,11 +20,11 @@
         "icon": "https://img.icons8.com/color/48/000000/spring-logo.png"
     },
     {
-        "name": "IBM MQ / JMS",
+        "name": "IBM MQ",
         "icon": "https://img.icons8.com/color/48/000000/data-in-both-directions.png"
     },
     {
-        "name": "XML / XSLT",
+        "name": "XSLT",
         "icon": "https://img.icons8.com/color/48/000000/xml-file.png"
     },
     {
@@ -32,7 +32,7 @@
         "icon": "https://img.icons8.com/color/48/000000/oracle-logo.png"
     },
     {
-        "name": "Oracle WebLogic",
+        "name": "WebLogic",
         "icon": "https://img.icons8.com/color/48/000000/oracle-logo.png"
     },
     {
@@ -64,7 +64,7 @@
         "icon": "https://img.icons8.com/color/48/000000/amazon-web-services.png"
     },
     {
-        "name": "Flutter / Dart",
+        "name": "Flutter",
         "icon": "https://img.icons8.com/color/48/000000/flutter.png"
     },
     {
@@ -72,7 +72,7 @@
         "icon": "https://img.icons8.com/color/48/000000/python--v1.png"
     },
     {
-        "name": "PHP / Laravel",
+        "name": "PHP",
         "icon": "https://img.icons8.com/offices/48/000000/php-logo.png"
     },
     {
@@ -80,15 +80,15 @@
         "icon": "https://img.icons8.com/color/48/000000/javascript--v1.png"
     },
     {
-        "name": "HTML5 / CSS3",
+        "name": "HTML/CSS",
         "icon": "https://img.icons8.com/color/48/000000/html-5--v1.png"
     },
     {
-        "name": "Git / GitLab",
+        "name": "Git",
         "icon": "https://img.icons8.com/color/48/000000/git.png"
     },
     {
-        "name": "GitHub Actions",
+        "name": "CI/CD",
         "icon": "https://img.icons8.com/glyph-neue/48/ffffff/github.png"
     },
     {

@@ -388,8 +388,9 @@ header .navbar ul li a:hover {
 }
 .about .row .content p {
   font-size: 1.5rem;
+  line-height: 1.7;
   margin-top: 1.5rem;
-  font-family: "Nunito";
+  font-family: "Nunito", "Poppins", sans-serif;
   font-weight: 600;
   text-transform: none;
 }
@@ -397,7 +398,7 @@ header .navbar ul li a:hover {
   display: flex;
   flex-wrap: wrap;
   gap: 1.5rem;
-  font-family: "Nunito";
+  font-family: "Nunito", "Poppins", sans-serif;
   font-weight: 600;
 }
 .about .row .content .box-container .box p {
