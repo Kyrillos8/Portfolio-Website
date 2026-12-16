@@ -4,9 +4,7 @@
     "desc": "Funds-transfer web app with transactional transfers, backend validation and JWT-secured endpoints. Built using Java, Spring Boot, Spring Security, Angular, PostgreSQL.",
     "image": "banky",
     "category": "Spring",
-    "links": {
-      "code": "https://github.com/Kyrillos8/Banky"
-    }
+    "links": {}
   },
   {
     "name": "Auto Parts Inventory",
