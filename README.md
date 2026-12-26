@@ -1,18 +1,14 @@
-## Portfolio-Website
-Portfolio website built using HTML5, CSS3, JavaScript, and jQuery.
+# Kyrillos Emad, portfolio
 
-<a href="https://kyrillos8.github.io/Portfolio-Website/" target="_blank">**Visit Now** 🚀</a>
+Live site: https://kyrillos8.github.io/Portfolio-Website/
 
-### Extras : 
-Particle.js, Typed.js, Tilt.js, Scroll Reveal, Tawk.to, Font Awesome and JSON
+One page of plain HTML, CSS and JavaScript, with no build step and no external libraries.
 
-## 📌 Sneak Peek of Main Page 🙈 :
-![mockup](/assets/images/1s.png)
-![ss](/assets/images/2s.png)
+- `index.html`: all the content
+- `assets/css/site.css`: styles
+- `assets/js/site.js`: menu, the trade finance path and the copy button
+- `assets/Kyrillos_Emad_Technical_Consultant_Resume.pdf`: current CV
 
+To run it locally, serve the folder (for example `python3 -m http.server`) and open the address it prints.
 
-<h2>📬 Contact</h2>
-
-Feel free to reach me through the below handles if you'd like to contact me.
-
-[![linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kyrillosemadz)
+The Archivo typeface is used under the SIL Open Font License.
