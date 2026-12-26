@@ -52,7 +52,7 @@
     <h2>Follow a trade finance request through the systems I work on</h2>
     <div class="ribbon" aria-hidden="true"><svg></svg></div>
     <div class="stops">
-      <article class="stop" id="stop-1">
+      <div class="stop" id="stop-1">
         <h3><span>FCC screens</span></h3>
         <div class="stop-body">
           <p class="what">A company’s finance team asks its bank for a letter of credit or a guarantee.</p>
@@ -61,8 +61,8 @@
             <li>Built bank and client branding in Angular and SCSS, localized for about 20 languages.</li>
           </ul>
         </div>
-      </article>
-      <article class="stop" id="stop-2">
+      </div>
+      <div class="stop" id="stop-2">
         <h3><span>TICC mapping</span></h3>
         <div class="stop-body">
           <p class="what">The Trade Innovation Client Connector translates the request into a format the trade engine understands.</p>
@@ -71,8 +71,8 @@
             <li>Checked that all 165 stylesheets compile against the new TICC libraries.</li>
           </ul>
         </div>
-      </article>
-      <article class="stop" id="stop-3">
+      </div>
+      <div class="stop" id="stop-3">
         <h3><span>IBM MQ</span></h3>
         <div class="stop-body">
           <p class="what">The message queue carries the request from one system to the other.</p>
@@ -81,8 +81,8 @@
             <li>Merged the queue routing and zone settings into the upgraded version.</li>
           </ul>
         </div>
-      </article>
-      <article class="stop" id="stop-4">
+      </div>
+      <div class="stop" id="stop-4">
         <h3><span>Trade Innovation</span></h3>
         <div class="stop-body">
           <p class="what">The bank’s trade finance team processes the request.</p>
@@ -91,7 +91,7 @@
             <li>Trace production and UAT issues with application logs and Oracle queries.</li>
           </ul>
         </div>
-      </article>
+      </div>
     </div>
   </div>
 </section>
@@ -141,19 +141,23 @@
 <section class="sec tint" id="projects">
   <div class="wrap">
     <h2>Projects</h2>
-    <div class="lead-projects">
-      <article class="feature">
+    <article class="feature shot">
+      <div>
         <h3>Banky</h3>
         <p>A banking-style web app where signed-in users transfer money and see their transaction history. Each transfer is a single database transaction, and the backend blocks invalid or unauthorized ones.</p>
         <p class="tech">Java, Spring Boot, Spring Security, JWT, Angular, PostgreSQL</p>
-      </article>
-      <article class="feature">
-        <h3>Auto parts inventory and sales</h3>
-        <p>An Arabic-first system that works offline: stock, purchasing, invoices, partial payments, returns and 29 reports. Every stock change is a permanent ledger entry, so mistakes are reversed, never erased.</p>
-        <p class="tech">Flutter, Dart, SQLite, GitHub Actions</p>
-        <a href="https://github.com/Kyrillos8/automotive-inventory" target="_blank" rel="noopener">See the inventory code</a>
-      </article>
-    </div>
+      </div>
+      <figure>
+        <img src="./assets/images/banky.webp" width="1400" height="926" loading="lazy" alt="Banky’s transaction logs page: a money flow chart, a chart of recent transfers, and a table of transfers with amounts">
+        <figcaption>The transaction history screen, with sample data</figcaption>
+      </figure>
+    </article>
+    <article class="feature">
+      <h3>Auto parts inventory and sales</h3>
+      <p>An Arabic-first system that works offline: stock, purchasing, invoices, partial payments, returns and 29 reports. Every stock change is a permanent ledger entry, so mistakes are reversed, never erased.</p>
+      <p class="tech">Flutter, Dart, SQLite, GitHub Actions</p>
+      <a href="https://github.com/Kyrillos8/automotive-inventory" target="_blank" rel="noopener">See the inventory code</a>
+    </article>
     <ul class="more">
       <li><h3>Expand</h3><p>Graduation project: 3D and AR virtual try-on that shops can add to their own products. Node.js, Next.js, MongoDB, AWS.</p><a href="https://github.com/Kyrillos8/Expand" target="_blank" rel="noopener">Code<span class="vh"> for Expand</span></a></li>
       <li><h3>Follow-up portal and CRM</h3><p>Management portal where each user’s role decides what they can see and do. Java, React, MySQL.</p></li>
