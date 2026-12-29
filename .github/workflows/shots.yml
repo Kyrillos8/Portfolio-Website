@@ -1,0 +1,35 @@
+name: Inventory screenshots (temporary)
+on:
+  push:
+    branches: [tmp-inventory-shots]
+permissions:
+  contents: write
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Kyrillos8/automotive-inventory
+          path: app
+      - uses: subosito/flutter-action@v2
+        with: {channel: stable, cache: true}
+      - name: Capture
+        working-directory: app
+        continue-on-error: true
+        run: |
+          sudo apt-get update -y >/dev/null && sudo apt-get install -y libsqlite3-dev >/dev/null
+          cp ../shots-src/shots_test.dart test/shots_test.dart
+          curl -sSfL -o shots_font.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/cairo/Cairo%5Bslnt%2Cwght%5D.ttf"
+          { flutter pub get && dart run build_runner build --delete-conflicting-outputs; } > ../setup.log 2>&1
+          export FLUTTER_ROOT="$(dirname "$(dirname "$(readlink -f "$(which flutter)")")")"
+          flutter test --update-goldens test/shots_test.dart > ../test.log 2>&1
+      - name: Save results to this branch
+        run: |
+          mkdir -p shots-out && cp app/test/out/*.png shots-out/ || true
+          tail -c 6000 setup.log > shots-out/setup.log || true
+          tail -c 15000 test.log > shots-out/test.log || true
+          git config user.name ci && git config user.email ci@example.com
+          git add shots-out && git commit -qm "Screenshots" && git push -q
