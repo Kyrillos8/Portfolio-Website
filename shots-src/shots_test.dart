@@ -78,6 +78,7 @@ Future<void> seed(AppDatabase db) async {
 
 void main() {
   testWidgets('shots', (tester) async {
+    debugDisableShadows = false;
     tester.view.physicalSize = const Size(1170, 2280);
     tester.view.devicePixelRatio = 3;
     addTearDown(tester.view.reset);
@@ -115,9 +116,8 @@ void main() {
       await settle();
       await expectLater(find.byType(AutoPartsApp), matchesGoldenFile('out/${s.key}.png'));
     }
+    debugDisableShadows = true;
     await tester.pumpWidget(const SizedBox());
-    container.dispose();
-    await tester.runAsync(() => db.close());
     await tester.pump(const Duration(seconds: 5));
-  });
+  }, timeout: const Timeout(Duration(minutes: 3)));
 }
