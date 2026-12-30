@@ -1,0 +1,100 @@
+atabase/tables.dart: This parameter should be a simple class name
+      ╷
+  317 │   IntColumn get supplierId => integer().references(Suppliers, #id)();
+      │                                                    ^^^^^^^^^
+      ╵
+W drift_dev on lib/core/database/tables.dart:
+  line 328, column 56 of package:automotive_inventory/core/database/tables.dart: This parameter should be a simple class name
+      ╷
+  328 │   IntColumn get goodsReceiptId => integer().references(GoodsReceipts, #id)();
+      │                                                        ^^^^^^^^^^^^^
+      ╵
+W drift_dev on lib/core/database/tables.dart:
+  line 329, column 72 of package:automotive_inventory/core/database/tables.dart: This parameter should be a simple class name
+      ╷
+  329 │   IntColumn get purchaseOrderLineId => integer().nullable().references(PurchaseOrderLines, #id)();
+      │                                                                        ^^^^^^^^^^^^^^^^^^
+      ╵
+W drift_dev on lib/core/database/tables.dart:
+  line 330, column 51 of package:automotive_inventory/core/database/tables.dart: This parameter should be a simple class name
+      ╷
+  330 │   IntColumn get productId => integer().references(Products, #id)();
+      │                                                   ^^^^^^^^
+      ╵
+W drift_dev on lib/core/database/tables.dart:
+  line 340, column 52 of package:automotive_inventory/core/database/tables.dart: This parameter should be a simple class name
+      ╷
+  340 │   IntColumn get supplierId => integer().references(Suppliers, #id)();
+      │                                                    ^^^^^^^^^
+      ╵
+W drift_dev on lib/core/database/tables.dart:
+  line 341, column 67 of package:automotive_inventory/core/database/tables.dart: This parameter should be a simple class name
+      ╷
+  341 │   IntColumn get goodsReceiptId => integer().nullable().references(GoodsReceipts, #id)();
+      │                                                                   ^^^^^^^^^^^^^
+      ╵
+W drift_dev on lib/core/database/tables.dart:
+  line 351, column 58 of package:automotive_inventory/core/database/tables.dart: This parameter should be a simple class name
+      ╷
+  351 │   IntColumn get supplierReturnId => integer().references(SupplierReturns, #id)();
+      │                                                          ^^^^^^^^^^^^^^^
+      ╵
+W drift_dev on lib/core/database/tables.dart:
+  line 352, column 51 of package:automotive_inventory/core/database/tables.dart: This parameter should be a simple class name
+      ╷
+  352 │   IntColumn get productId => integer().references(Products, #id)();
+      │                                                   ^^^^^^^^
+      ╵
+W drift_dev on lib/core/database/tables.dart:
+  line 382, column 63 of package:automotive_inventory/core/database/tables.dart: This parameter should be a simple class name
+      ╷
+  382 │   IntColumn get customerId => integer().nullable().references(Customers, #id)();
+      │                                                               ^^^^^^^^^
+      ╵
+W drift_dev on lib/core/database/tables.dart:
+  line 401, column 48 of package:automotive_inventory/core/database/tables.dart: This parameter should be a simple class name
+      ╷
+  401 │   IntColumn get saleId => integer().references(Sales, #id, onDelete: KeyAction.cascade)();
+      │                                                ^^^^^
+      ╵
+W drift_dev on lib/core/database/tables.dart:
+  line 402, column 51 of package:automotive_inventory/core/database/tables.dart: This parameter should be a simple class name
+      ╷
+  402 │   IntColumn get productId => integer().references(Products, #id)();
+      │                                                   ^^^^^^^^
+      ╵
+W drift_dev on lib/core/database/tables.dart:
+  line 416, column 48 of package:automotive_inventory/core/database/tables.dart: This parameter should be a simple class name
+      ╷
+  416 │   IntColumn get saleId => integer().references(Sales, #id)();
+      │                                                ^^^^^
+      ╵
+W drift_dev on lib/core/database/tables.dart:
+  line 422, column 70 of package:automotive_inventory/core/database/tables.dart: This parameter should be a simple class name
+      ╷
+  422 │   IntColumn get reversesPaymentId => integer().nullable().references(SalePayments, #id)();
+      │                                                                      ^^^^^^^^^^^^
+      ╵
+W drift_dev on lib/core/database/tables.dart:
+  line 431, column 48 of package:automotive_inventory/core/database/tables.dart: This parameter should be a simple class name
+      ╷
+  431 │   IntColumn get saleId => integer().references(Sales, #id)();
+      │                                                ^^^^^
+      ╵
+W drift_dev on lib/core/database/tables.dart:
+  line 445, column 55 of package:automotive_inventory/core/database/tables.dart: This parameter should be a simple class name
+      ╷
+  445 │   IntColumn get salesReturnId => integer().references(SalesReturns, #id)();
+      │                                                       ^^^^^^^^^^^^
+      ╵
+W drift_dev on lib/core/database/tables.dart:
+  line 446, column 52 of package:automotive_inventory/core/database/tables.dart: This parameter should be a simple class name
+      ╷
+  446 │   IntColumn get saleLineId => integer().references(SaleLines, #id)();
+      │                                                    ^^^^^^^^^
+      ╵
+  20s drift_dev on 188 inputs: 54 output; spent 16s analyzing, 2s resolving, 2s sdk; lib/core/errors/business_exception.dart
+  20s drift_dev on 188 inputs: 47 skipped, 94 output, 47 no-op; spent 16s analyzing, 2s resolving, 2s sdk
+  0s source_gen:combining_builder on 94 inputs; lib/app/app.dart
+  0s source_gen:combining_builder on 94 inputs: 47 skipped, 1 output, 46 no-op
+  Built with build_runner/aot in 53s; wrote 95 outputs.
