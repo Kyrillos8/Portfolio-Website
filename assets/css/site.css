@@ -80,6 +80,7 @@ h3{font-size:1.2rem;font-weight:640;line-height:1.35}
 .shot{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:3.5rem;align-items:start}
 .shot figure{margin:.4rem 0 0}
 .shot img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.shot img[src*="inventory"]{border:0}
 .shot figcaption{margin-top:.6rem;font-size:.95rem}
 .feature+.feature{border-color:var(--sea);margin-top:3rem}
 .feature h3{font-size:1.6rem;font-stretch:108%;letter-spacing:-.01em}
